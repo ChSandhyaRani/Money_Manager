@@ -1,0 +1,33 @@
+/* Write your CSS here */
+.money-details {
+  display: flex;
+  flex-direction: row;
+}
+.card {
+  width: 300px;
+  padding: 20px;
+  display: flex;
+  margin: 40px;
+  margin-right: 70px;
+  margin-left: 70px;
+  border-radius: 20px;
+  box-shadow: 2px 2px #cbd5e1;
+}
+img {
+  width: 70px;
+  height: 70px;
+  margin-top: 20px;
+  padding-right: 10px;
+}
+.balance {
+  background-color: #ecfccb;
+  border: 1px solid #84cc16;
+}
+.income {
+  background-color: #cffafe;
+  border: 1px solid #06b6d4;
+}
+.expenses {
+  background-color: #ede9fe;
+  border: 1px solid #7c3aed;
+}

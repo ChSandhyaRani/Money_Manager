@@ -1,0 +1,9 @@
+/* Write your CSS here */
+.transaction-item {
+  display: flex;
+  list-style-type: none;
+  border: 1px solid #d7dfe9;
+}
+.transaction-item p {
+  margin: 20px;
+}

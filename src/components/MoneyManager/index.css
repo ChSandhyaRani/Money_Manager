@@ -1,0 +1,59 @@
+/* Write your CSS here */
+.money-manager-container {
+  padding: 40px;
+  width: 100%;
+  height: 100%;
+}
+.header {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px;
+}
+span {
+  color: #0b69ff;
+  font-weight: bold;
+}
+.bottom-container {
+  display: flex;
+  justify-content: space-evenly;
+}
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #d7dfe9;
+  padding: 30px;
+}
+input,
+select {
+  padding: 5px;
+  border: 1px solid #d7dfe9;
+  margin: 5px;
+}
+label {
+  color: #7e858e;
+  margin: 5px;
+}
+button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+  width: 50px;
+  margin: 5px;
+}
+.transaction-history {
+  background-color: #ffffff;
+  border: 1px solid #d7dfe9;
+  padding: 30px;
+}
+.history-header {
+  display: flex;
+  list-style-type: none;
+  border: 1px solid #d7dfe9;
+}
+.history-header p {
+  margin: 20px;
+}
